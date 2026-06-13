@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>美彫骨整体スクール 九州｜未経験から手に職を。人生を変える整体スクール</title>
+<meta name="description" content="整体未経験でも大丈夫。福岡を拠点に九州エリアで開講する美彫骨整体スクール。本業と両立しながら、手に職をつけて人生の選択肢を増やしたいあなたへ。まずは無料説明会を。">
+<meta property="og:title" content="美彫骨整体スクール 九州｜未経験から手に職を。人生を変える整体スクール">
+<meta property="og:description" content="整体未経験でも大丈夫。福岡を拠点に九州エリアで開講する美彫骨整体スクール。本物の技術で、人生に選べる自由を。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@300;400;500;700&family=Shippori+Mincho:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FCFAF6;
+    --bg-2:#F7F1EA;
+    --bg-warm:#FBF4EE;
+    --ink:#332c27;
+    --ink-soft:#6b6056;
+    --ink-faint:#9a8f83;
+    --bordeaux:#7a2738;
+    --bordeaux-deep:#5e1c2b;
+    --gold:#a9863f;
+    --gold-soft:#b8954f;
+    --rose:#d6b4b2;
+    --rose-soft:#e8d4d1;
+    --line:rgba(122,39,56,.16);
+    --line-soft:rgba(51,44,39,.1);
+    --line-gold:rgba(169,134,63,.32);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Zen Kaku Gothic New',sans-serif;font-weight:400;
+    color:var(--ink);background:var(--bg);
+    line-height:2.1;font-size:15.5px;letter-spacing:.04em;
+    overflow-x:hidden;-webkit-font-smoothing:antialiased;
+  }
+  .mincho{font-family:'Shippori Mincho',serif}
+  .latin{font-family:'Cormorant Garamond',serif}
+  h1,h2,h3,.disp{font-family:'Shippori Mincho',serif;line-height:1.8;font-weight:600;letter-spacing:.1em}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  .wrap{width:min(90%,1000px);margin-inline:auto}
+  .narrow{width:min(90%,720px);margin-inline:auto}
+
+  .hline{width:40px;height:1px;background:var(--gold);margin:0 auto 28px}
+  .latin-label{
+    font-family:'Cormorant Garamond',serif;font-style:italic;
+    color:var(--gold);letter-spacing:.1em;font-size:1rem;display:block;
+    text-align:center;margin-bottom:10px;
+  }
+  .eyebrow{
+    display:block;text-align:center;color:var(--bordeaux);font-weight:400;
+    font-size:.72rem;letter-spacing:.32em;margin-bottom:30px;
+  }
+  .sec-title{
+    text-align:center;font-size:clamp(1.4rem,4.4vw,1.95rem);font-weight:600;
+    margin-bottom:22px;letter-spacing:.12em;color:var(--ink);
+  }
+  .sec-title .hl{color:var(--bordeaux)}
+  .sec-intro{
+    text-align:center;color:var(--ink-soft);max-width:32em;margin:0 auto 52px;
+    font-weight:300;font-size:.95rem;line-height:2.2;
+  }
+  .pad{padding:84px 0}
+
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.9em;
+    font-family:'Shippori Mincho',serif;font-weight:500;font-size:1rem;
+    letter-spacing:.1em;padding:1.2em 3em;border:1px solid var(--bordeaux);
+    color:var(--bordeaux);background:transparent;cursor:pointer;
+    transition:background .4s ease,color .4s ease;position:relative;
+  }
+  .btn:hover,.btn:focus-visible{background:var(--bordeaux);color:#fff}
+  .btn .ar{transition:transform .3s ease}
+  .btn:hover .ar{transform:translateX(5px)}
+  .btn-fill{background:var(--bordeaux);color:#fff;border-color:var(--bordeaux)}
+  .btn-fill:hover{background:var(--bordeaux-deep);color:#fff}
+
+  /* ===== HERO ===== */
+  .hero{
+    position:relative;text-align:center;padding:92px 0 100px;overflow:hidden;
+    background:linear-gradient(170deg,#FFFDFA 0%,var(--bg-warm) 70%,var(--bg-2) 100%);
+  }
+  .hero::before,.hero::after{
+    content:"";position:absolute;border:1px solid var(--line-gold);border-radius:50%;pointer-events:none;opacity:.6;
+  }
+  .hero::before{width:520px;height:520px;top:-170px;right:-170px}
+  .hero::after{width:340px;height:340px;bottom:-150px;left:-130px}
+  .hero .wrap{position:relative;z-index:1}
+  .hero h1{
+    font-size:clamp(1.9rem,7vw,2.7rem);font-weight:600;color:var(--ink);
+    letter-spacing:.16em;line-height:1.95;
+  }
+  .hero h1 .line{display:block}
+  .hero h1 .hl{color:var(--bordeaux);position:relative}
+  .hero .lead{
+    font-weight:300;font-size:clamp(.92rem,2.4vw,1rem);color:var(--ink-soft);
+    margin:38px auto 46px;max-width:26em;line-height:2.4;letter-spacing:.08em;
+  }
+  .scroll-cue{margin-top:54px;font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--gold);font-size:.85rem;letter-spacing:.1em}
+  .scroll-cue span{display:block;width:1px;height:40px;margin:10px auto 0;background:linear-gradient(var(--gold),transparent);animation:cue 2s ease-in-out infinite}
+  @keyframes cue{0%,100%{transform:scaleY(.3);opacity:.3;transform-origin:top}50%{transform:scaleY(1);opacity:1;transform-origin:top}}
+
+  /* ===== EMPATHY ===== */
+  .empathy{background:var(--bg)}
+  .bubble-list{display:grid;gap:1px;max-width:660px;margin:0 auto;background:var(--line-soft);border:1px solid var(--line-soft)}
+  .bubble{background:var(--bg);padding:24px 28px;font-weight:300;font-size:.96rem;line-height:2;color:var(--ink)}
+  .bubble .q{font-family:'Cormorant Garamond',serif;color:var(--gold);font-size:1.3rem;margin-right:.6em;font-style:italic}
+  .empathy .turn{
+    text-align:center;margin-top:50px;font-family:'Shippori Mincho',serif;
+    font-weight:600;font-size:clamp(1.15rem,3.6vw,1.5rem);color:var(--bordeaux);letter-spacing:.1em;line-height:1.9;
+  }
+  .empathy .turn small{display:block;font-size:.85rem;color:var(--ink-soft);font-weight:300;font-family:'Zen Kaku Gothic New';margin-top:16px;letter-spacing:.06em}
+
+  /* ===== METHOD ===== */
+  .method{background:linear-gradient(180deg,var(--bg) 0%,var(--bg-warm) 100%)}
+  .method-card{border:1px solid var(--line-gold);padding:clamp(30px,5vw,56px);position:relative;background:#fff}
+  .method-card .corner{position:absolute;width:18px;height:18px;border:1px solid var(--gold)}
+  .method-card .corner.tl{top:-1px;left:-1px;border-right:none;border-bottom:none}
+  .method-card .corner.tr{top:-1px;right:-1px;border-left:none;border-bottom:none}
+  .method-card .corner.bl{bottom:-1px;left:-1px;border-right:none;border-top:none}
+  .method-card .corner.br{bottom:-1px;right:-1px;border-left:none;border-top:none}
+  .method-badge{
+    display:inline-block;color:var(--bordeaux);border:1px solid var(--bordeaux);
+    font-family:'Shippori Mincho',serif;font-size:.74rem;letter-spacing:.18em;padding:.5em 1.3em;margin-bottom:24px;
+  }
+  .method-card h3{font-size:clamp(1.25rem,3.6vw,1.6rem);color:var(--ink);margin-bottom:20px;letter-spacing:.1em}
+  .method-card .mtext{font-weight:300;color:var(--ink-soft);line-height:2.2;font-size:.95rem}
+  .method-points{display:grid;gap:0;margin-top:34px;border-top:1px solid var(--line-soft)}
+  .method-points li{
+    list-style:none;display:flex;gap:18px;align-items:baseline;
+    padding:20px 4px;border-bottom:1px solid var(--line-soft);font-weight:300;line-height:1.9;color:var(--ink);
+  }
+  .method-points .num{flex-shrink:0;font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--gold);font-style:italic;min-width:1.6em}
+
+  /* ===== STORY ===== */
+  .story{background:var(--bg-2)}
+  .story-inner{border:1px solid var(--line-gold);padding:clamp(30px,5vw,60px);background:#fff}
+  .story-tag{display:block;text-align:center;color:var(--gold);font-family:'Cormorant Garamond',serif;font-style:italic;letter-spacing:.1em;margin-bottom:14px;font-size:1rem}
+  .story-inner h3{text-align:center;font-size:clamp(1.3rem,3.8vw,1.7rem);color:var(--ink);margin-bottom:40px;line-height:1.9;letter-spacing:.08em}
+  .story-inner h3 .hl{color:var(--bordeaux)}
+  .story-body p{margin-bottom:22px;font-weight:300;color:var(--ink);line-height:2.25;font-size:.95rem}
+  .story-body .em{color:var(--bordeaux);font-weight:400}
+  .story-quote{
+    margin:36px 0;padding:6px 0;text-align:center;font-family:'Shippori Mincho',serif;
+    font-weight:600;font-size:clamp(1.1rem,3vw,1.32rem);color:var(--bordeaux);
+    line-height:1.9;letter-spacing:.08em;position:relative;
+  }
+  .story-quote::before,.story-quote::after{content:"";display:block;width:30px;height:1px;background:var(--gold);margin:18px auto}
+  .story-sign{text-align:center;margin-top:40px}
+  .story-sign small{display:block;color:var(--ink-soft);font-weight:300;font-size:.82rem;letter-spacing:.1em;margin-bottom:8px}
+  .story-sign strong{font-family:'Shippori Mincho',serif;font-weight:600;color:var(--ink);font-size:1.3rem;letter-spacing:.2em}
+
+  /* ===== RESULTS (bordeaux accent block) ===== */
+  .results{background:linear-gradient(170deg,var(--bordeaux) 0%,var(--bordeaux-deep) 100%);text-align:center;color:#F3E3E0}
+  .results .latin-label{color:#E0BE84}
+  .results .hline{background:#E0BE84}
+  .results .sec-title{color:#fff}
+  .results .sec-title .hl{color:#E8C988}
+  .results .sec-intro{color:#E5CDC9}
+  .stat-grid{display:grid;grid-template-columns:repeat(3,1fr);margin-top:44px;border:1px solid rgba(224,190,132,.3)}
+  .stat{padding:36px 16px;border-right:1px solid rgba(224,190,132,.3)}
+  .stat:last-child{border-right:none}
+  .stat .big{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(2.6rem,11vw,3.6rem);line-height:1;color:#E8C988;letter-spacing:.02em}
+  .stat .big small{font-size:.32em;letter-spacing:.05em;margin-left:3px;font-family:'Shippori Mincho',serif;color:#E0BE84}
+  .stat .cap{font-size:.82rem;margin-top:16px;font-weight:300;color:#E5CDC9;line-height:1.8;letter-spacing:.06em}
+  .results .note{margin-top:40px;font-weight:300;font-size:1rem;color:#F3E3E0;letter-spacing:.06em;line-height:2}
+  .results .note .hl{color:#E8C988;font-family:'Shippori Mincho',serif}
+
+  /* ===== TARGET (natural, no type labels) ===== */
+  .target{background:var(--bg)}
+  .target-list{display:grid;gap:0;max-width:760px;margin:0 auto 48px;border-top:1px solid var(--line-soft)}
+  .target-row{
+    display:flex;gap:22px;align-items:baseline;padding:26px 4px;
+    border-bottom:1px solid var(--line-soft);
+  }
+  .target-row .mk{flex-shrink:0;font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--gold);font-size:1.2rem;min-width:1.8em}
+  .target-row .tx{font-weight:300;color:var(--ink);line-height:1.9;font-size:.98rem}
+  .target-row .tx b{font-family:'Shippori Mincho',serif;font-weight:600;color:var(--bordeaux);letter-spacing:.04em}
+  .target-msg{text-align:center;max-width:680px;margin:0 auto}
+  .target-msg h3{font-size:clamp(1.2rem,3.4vw,1.5rem);color:var(--ink);margin-bottom:22px;line-height:1.9;letter-spacing:.08em}
+  .target-msg h3 .hl{color:var(--bordeaux)}
+  .target-msg p{font-weight:300;color:var(--ink-soft);line-height:2.2;font-size:.95rem}
+
+  /* ===== COURSES ===== */
+  .courses{background:linear-gradient(180deg,var(--bg) 0%,var(--bg-2) 100%)}
+  .step-track{display:grid;gap:22px}
+  .course-card{border:1px solid var(--line-gold);padding:clamp(26px,4vw,40px);position:relative;background:#fff;transition:box-shadow .4s ease,border-color .4s ease}
+  .course-card:hover{box-shadow:0 18px 40px -24px rgba(122,39,56,.4);border-color:var(--bordeaux)}
+  .course-head{display:flex;align-items:baseline;gap:18px;margin-bottom:18px;flex-wrap:wrap}
+  .course-step{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--gold);font-size:1.05rem;letter-spacing:.06em;white-space:nowrap}
+  .course-step b{font-size:1.5rem;font-style:normal;font-weight:600}
+  .course-lvl{font-family:'Shippori Mincho',serif;color:var(--bordeaux);font-size:.82rem;letter-spacing:.14em}
+  .course-card h3{font-size:clamp(1.2rem,3.2vw,1.45rem);color:var(--ink);margin-bottom:16px;letter-spacing:.1em}
+  .course-card .desc{font-weight:300;color:var(--ink-soft);margin-bottom:24px;font-size:.92rem;line-height:2.1}
+  .course-meta{display:flex;flex-wrap:wrap;gap:0;border-top:1px solid var(--line-soft)}
+  .course-meta .chip{padding:16px 26px 16px 0;margin-right:26px}
+  .course-meta .chip span{display:block;font-size:.68rem;color:var(--ink-faint);letter-spacing:.12em;margin-bottom:6px;font-weight:300}
+  .course-meta .chip strong{font-family:'Shippori Mincho',serif;font-weight:600;font-size:1.05rem;letter-spacing:.04em;color:var(--ink)}
+  .course-meta .chip.price strong{color:var(--bordeaux)}
+  .course-note{text-align:center;font-size:.78rem;color:var(--ink-faint);margin-top:30px;font-weight:300;line-height:1.9;letter-spacing:.05em}
+  .step-up{margin-top:30px;border:1px solid var(--line-gold);background:var(--bg-warm);padding:clamp(24px,4vw,36px);text-align:center;position:relative}
+  .step-up-label{display:block;font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--gold);letter-spacing:.1em;font-size:1rem;margin-bottom:14px}
+  .step-up-text{font-weight:300;color:var(--ink-soft);line-height:2.2;font-size:.93rem;letter-spacing:.04em}
+  .step-up-text b{font-family:'Shippori Mincho',serif;font-weight:600;color:var(--bordeaux);letter-spacing:.02em}
+
+  /* ===== FEATURES ===== */
+  .feat{background:var(--bg-2)}
+  .feat-grid{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line-soft);background:#fff}
+  .feat-card{padding:40px 26px;text-align:center;border-right:1px solid var(--line-soft)}
+  .feat-card:last-child{border-right:none}
+  .feat-card .ic{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--gold);font-size:1.6rem;margin-bottom:18px}
+  .feat-card h3{font-size:1.02rem;color:var(--ink);margin-bottom:14px;letter-spacing:.08em}
+  .feat-card p{font-weight:300;font-size:.88rem;color:var(--ink-soft);line-height:2}
+
+  /* ===== FAQ ===== */
+  .faq{background:linear-gradient(180deg,var(--bg-2) 0%,var(--bg) 100%)}
+  .faq-list{max-width:740px;margin:0 auto;border-top:1px solid var(--line-soft)}
+  .faq-item{border-bottom:1px solid var(--line-soft)}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;cursor:pointer;
+    padding:24px 4px;font-family:'Shippori Mincho',serif;font-weight:500;
+    font-size:.98rem;color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:16px;letter-spacing:.06em;line-height:1.7;
+  }
+  .faq-q .qm{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--bordeaux);margin-right:.5em}
+  .faq-q .tog{flex-shrink:0;color:var(--bordeaux);font-family:'Cormorant Garamond',serif;font-size:1.4rem;transition:transform .35s ease;line-height:1}
+  .faq-item.open .tog{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease}
+  .faq-a .inner{padding:0 4px 26px;font-weight:300;color:var(--ink-soft);line-height:2.2;font-size:.92rem}
+
+  /* ===== FINAL ===== */
+  .final{
+    text-align:center;padding:100px 0;position:relative;overflow:hidden;
+    background:linear-gradient(170deg,var(--bordeaux) 0%,var(--bordeaux-deep) 100%);color:#F3E3E0;
+  }
+  .final::before{content:"";position:absolute;width:600px;height:600px;border:1px solid rgba(224,190,132,.25);border-radius:50%;top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none}
+  .final .wrap{position:relative;z-index:1}
+  .final .latin-label{color:#E0BE84}
+  .final .hline{background:#E0BE84}
+  .final h2{font-size:clamp(1.5rem,4.6vw,2.1rem);color:#fff;line-height:1.9;letter-spacing:.1em;font-weight:600}
+  .final h2 .hl{color:#E8C988}
+  .final p{margin:28px auto 44px;max-width:28em;font-weight:300;color:#E5CDC9;line-height:2.3;font-size:.95rem}
+  .final .btn-fill{background:#fff;color:var(--bordeaux);border-color:#fff}
+  .final .btn-fill:hover{background:#F3E3E0;color:var(--bordeaux-deep)}
+  .final .line-note{margin-top:26px;font-size:.8rem;color:#E0BE84;font-family:'Cormorant Garamond',serif;font-style:italic;letter-spacing:.06em}
+
+  footer{background:#2a161b;color:#CDB5AE;text-align:center;padding:50px 0;font-size:.8rem;font-weight:300;line-height:2}
+  footer .fname{font-family:'Shippori Mincho',serif;font-weight:600;font-size:1.1rem;color:#fff;margin-bottom:6px;letter-spacing:.16em}
+  footer .flatin{font-family:'Cormorant Garamond',serif;font-style:italic;color:#E0BE84;letter-spacing:.1em;margin-bottom:18px;font-size:.9rem}
+  footer .small{opacity:.7;margin-top:16px;font-size:.74rem;line-height:1.9}
+
+  .sticky-cta{
+    position:fixed;left:0;right:0;bottom:0;z-index:50;
+    background:rgba(252,250,246,.95);backdrop-filter:blur(8px);
+    padding:12px 16px;border-top:1px solid var(--line);
+    transform:translateY(120%);transition:transform .45s ease;
+  }
+  .sticky-cta.show{transform:translateY(0)}
+  .sticky-cta .btn{width:100%;padding:1em;font-size:.94rem}
+
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  @media(max-width:720px){
+    .stat-grid{grid-template-columns:1fr}
+    .stat{border-right:none;border-bottom:1px solid rgba(224,190,132,.3)}
+    .stat:last-child{border-bottom:none}
+    .feat-grid{grid-template-columns:1fr}
+    .feat-card{border-right:none;border-bottom:1px solid var(--line-soft)}
+    .feat-card:last-child{border-bottom:none}
+    .pad{padding:66px 0}
+    body{padding-bottom:78px}
+    .course-meta{flex-direction:column}
+    .course-meta .chip{padding:14px 0;border-bottom:1px solid var(--line-soft);margin-right:0}
+    .course-meta .chip:last-child{border-bottom:none}
+  }
+  @media(prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    .reveal{opacity:1;transform:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap">
+    <span class="latin-label">Bichokotsu Seitai School</span>
+    <div class="hline"></div>
+    <span class="eyebrow">福岡発 ・ 九州エリア 整体スクール</span>
+    <h1>
+      <span class="line">妻だから、母だから、</span>
+      <span class="line"><span class="hl">夢を諦めない。</span></span>
+    </h1>
+    <p class="lead">未経験から、手に職を。<br>本業と両立しながら、<br>人生に「選べる自由」を増やす。</p>
+    <div><a href="#final" class="btn">無料説明会で話を聞く<span class="ar">→</span></a></div>
+    <div class="scroll-cue">Scroll<span></span></div>
+  </div>
+</header>
+
+<!-- EMPATHY -->
+<section class="empathy pad">
+  <div class="wrap reveal">
+    <span class="latin-label">Maybe you…</span>
+    <div class="hline"></div>
+    <h2 class="sec-title">こんな気持ち、<span class="hl">ありませんか</span></h2>
+    <p class="sec-intro">かつての私も、まったく同じことを思っていました。</p>
+    <div class="bubble-list">
+      <div class="bubble"><span class="q">01</span>毎日が家と職場の往復だけ。「私はずっとこのままなのかな」と、ふと不安になる。</div>
+      <div class="bubble"><span class="q">02</span>SNSで夢に向かう人を見るたび、自分だけ立ち止まっている気がする。</div>
+      <div class="bubble"><span class="q">03</span>本当はもっと挑戦したい。けれど「私には無理かも」と、一歩が踏み出せない。</div>
+      <div class="bubble"><span class="q">04</span>子どもに、自分らしく人生を楽しむ母の姿を見せたい。</div>
+    </div>
+    <p class="turn">大丈夫。私も、そうでした。<small>人生を変えるのは、特別な才能ではありません。まずは一歩、動いてみること。</small></p>
+  </div>
+</section>
+
+<!-- METHOD -->
+<section class="method pad">
+  <div class="wrap reveal">
+    <span class="latin-label">The Method</span>
+    <div class="hline"></div>
+    <h2 class="sec-title">人生を変えたのは、<span class="hl">本物の技術</span></h2>
+    <p class="sec-intro">ポジティブになったからでも、自己啓発を学んだからでもありません。本物の技術があったから、人生が変わりました。</p>
+    <div class="method-card">
+      <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+      <span class="method-badge">特許取得技術</span>
+      <h3>美彫骨整体メソッド®とは</h3>
+      <p class="mtext">独自の整骨技術から開発された、骨格を整えるための矯正技術です。頭蓋骨へのやさしいアプローチと、体の可動域を考えた優しい圧で、美容と健康の両面から体を整えます。強い力で「バキバキ」しないからこそ、力に自信のない女性でも、無理なく習得できます。</p>
+      <ul class="method-points">
+        <li><span class="num">i</span><span>頭蓋骨へのやさしいアプローチで、全身の筋肉をゆるめ、骨格を整える</span></li>
+        <li><span class="num">ii</span><span>頭痛・耳鳴り・顎関節の不調、小顔・顔の歪みの改善まで対応できる</span></li>
+        <li><span class="num">iii</span><span>お客様リピート率98%。「また来たい」と言われる、確かな技術</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="story pad">
+  <div class="narrow reveal">
+    <span class="latin-label">My Story</span>
+    <div class="hline"></div>
+    <h2 class="sec-title" style="margin-bottom:46px">講師紹介</h2>
+    <div class="story-inner">
+      <span class="story-tag">Tomoe Fukagawa</span>
+      <h3>ごく普通のパート主婦だった私が、<br><span class="hl">人を育てる側</span>になるまで。</h3>
+      <div class="story-body">
+        <p>はじめまして、深川友絵です。今でこそ整体技術を教える認定講師として活動していますが、最初から講師だったわけではありません。以前の私は、自動車部品工場で働く、ごく普通のパート主婦でした。</p>
+        <p>朝は娘を保育園へ送り、仕事へ行き、買い物をして帰り、家事と育児。毎日がその繰り返し。<span class="em">「母親なんだから我慢するのが当たり前」</span>——そう思い込んでいました。けれど、ある日ふと思ったのです。「娘も将来、結婚したらこんな人生になるのかな」と。それだけは、嫌でした。</p>
+        <p>そんな時、産後から繰り返していたぎっくり首に悩んでいた私が、Instagramで見つけたのが美彫骨整体でした。Before / Afterの変化に衝撃を受け、福岡から山口県下関市まで、初めての高速道路運転で施術を受けに行きました。施術後の身体の軽さ、頭のスッキリ感に感動して——<span class="em">「この技術を学びたい」</span>と、その瞬間に決めました。</p>
+        <div class="story-quote">迷いはありませんでした。<br>私は、最初から上級コースを選びました。</div>
+        <p>中途半端に学ぶつもりは、ありませんでした。本物の技術に惚れ込んだからこそ、最初からすべてを学べる<span class="em">整体矯正上級コース</span>を選んだのです。2021年9月、子育て真っ最中で時間もお金も余裕がない中、教育ローンを使って受講を決意しました。「このままの人生で終わりたくない」——その想いひとつで、動き出したのです。</p>
+        <p>家事をしながらリモート授業を受け、移動中は録画を聞き、夫に施術モデルになってもらいました。限られた時間でも学べる環境があり、最短で技術を習得。自宅サロンを開業し、認定講師資格を取得。気づけば、昔憧れていた「人に教える仕事」を、実現していました。</p>
+        <p>妻だから、母だから、女性だから。そんな理由で、夢を諦めてほしくない。一歩踏み出したことで人生が変わった私だからこそ、<span class="em">かつての私と同じ女性の背中を、押したい</span>と思っています。</p>
+      </div>
+      <div class="story-sign">
+        <small>美彫骨整体学院 認定講師</small>
+        <strong>深川 友絵</strong>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTS -->
+<section class="results pad">
+  <div class="wrap reveal">
+    <span class="latin-label">Results</span>
+    <div class="hline"></div>
+    <h2 class="sec-title">本気の人が、<span class="hl">本当に変わっている</span></h2>
+    <p class="sec-intro">九州エリアで、私が育ててきた受講生の実績です。</p>
+    <div class="stat-grid">
+      <div class="stat"><div class="big">20<small>名</small></div><div class="cap">3年間で育成した<br>受講生</div></div>
+      <div class="stat"><div class="big">17<small>名</small></div><div class="cap">開業し、全員が<br>副業をスタート</div></div>
+      <div class="stat"><div class="big">70<small>万円↑</small></div><div class="cap">月収を達成した<br>受講生も</div></div>
+    </div>
+    <p class="note">中には、私と同じように<span class="hl">講師として受講生を育てる側</span>になった方もいます。</p>
+  </div>
+</section>
+
+<!-- TARGET -->
+<section class="target pad">
+  <div class="wrap reveal">
+    <span class="latin-label">For You</span>
+    <div class="hline"></div>
+    <h2 class="sec-title">こんなあなたに、<span class="hl">来てほしい</span></h2>
+    <p class="sec-intro">完璧な準備が整うのを、待つ必要はありません。</p>
+    <div class="target-list">
+      <div class="target-row"><span class="mk">i</span><span class="tx"><b>本気で人生を変えたい。</b>「いつか」ではなく、今動き出したい方</span></div>
+      <div class="target-row"><span class="mk">ii</span><span class="tx"><b>未経験から、手に職をつけたい。</b>確かな技術を、自分のものにしたい方</span></div>
+      <div class="target-row"><span class="mk">iii</span><span class="tx"><b>本業や子育てと両立したい。</b>自分のペースで、無理なく続けたい方</span></div>
+      <div class="target-row"><span class="mk">iv</span><span class="tx"><b>一人で抱え込みたくない。</b>同じ志を持つ仲間と、高め合いたい方</span></div>
+    </div>
+    <div class="target-msg">
+      <h3>「やってみたい」——その気持ちさえ<br><span class="hl">あれば、十分</span>です。</h3>
+      <p>私自身、一歩踏み出したことで人生が変わりました。だからこそ、同じ想いを持つあなたの背中を押したい。迷っているなら、まずは話を聞きに来てください。一緒に、その一歩を踏み出しましょう。</p>
+    </div>
+  </div>
+</section>
+
+<!-- COURSES -->
+<section class="courses pad">
+  <div class="wrap reveal">
+    <span class="latin-label">Course</span>
+    <div class="hline"></div>
+    <h2 class="sec-title">未経験から、<span class="hl">プロへ</span></h2>
+    <p class="sec-intro">あなたの目標に合わせて、ステップアップしながら技術を身につけられます。</p>
+    <div class="step-track">
+      <div class="course-card">
+        <div class="course-head"><span class="course-step"><b>I</b></span><span class="course-lvl">まずはここから ／ 初級</span></div>
+        <h3>頭蓋骨矯正コース</h3>
+        <p class="desc">頭蓋骨の構造を学び、矯正するための実技を習得。サロン開業のためのマーケティングや、ゼロから起業するマインドセットの座学まで。エステ・整体が完全初心者の方におすすめの、スタートコースです。</p>
+        <div class="course-meta">
+          <div class="chip"><span>受講期間</span><strong>合計15時間</strong></div>
+          <div class="chip price"><span>受講料（税込）</span><strong>330,000円</strong></div>
+        </div>
+      </div>
+      <div class="course-card">
+        <div class="course-head"><span class="course-step"><b>II</b></span><span class="course-lvl">技術の幅を広げる ／ 中級</span></div>
+        <h3>整体基礎コース</h3>
+        <p class="desc">頭蓋骨に加え、身体全体の骨・関節・筋膜の構造を理解し、全身を矯正する技術を習得。頭痛・顎関節の不調改善から、本来あるべき骨の位置への矯正まで。リピートされる実力を、身につけたい方へ。</p>
+        <div class="course-meta">
+          <div class="chip"><span>受講期間</span><strong>3ヶ月間（＋フォロー3ヶ月）</strong></div>
+          <div class="chip price"><span>受講料（税込）</span><strong>594,000円</strong></div>
+        </div>
+      </div>
+      <div class="course-card">
+        <div class="course-head"><span class="course-step"><b>III</b></span><span class="course-lvl">本物を極める ／ 上級</span></div>
+        <h3>整体矯正上級コース</h3>
+        <p class="desc">骨・関節・筋肉・筋膜・リンパまで、体のすべての構造を完全主義で習得。実際の症例から、お客様の痛みの原因と解決法を徹底的に解説します。どんな症状にも自信を持って応えられる施術者を目指す、最上位コース。私自身が、最初に選んだコースです。</p>
+        <div class="course-meta">
+          <div class="chip"><span>受講期間</span><strong>6ヶ月間（＋フォロー6ヶ月）</strong></div>
+          <div class="chip price"><span>受講料（税込）</span><strong>858,000円</strong></div>
+        </div>
+      </div>
+    </div>
+    <div class="step-up reveal">
+      <span class="step-up-label">Step up</span>
+      <p class="step-up-text">まずは<b>頭蓋骨矯正コース</b>から始めて、学びを深めたくなったら、<b>上位コースとの差額のお支払い</b>でステップアップできます。中級から上級へも、同じく差額のみ。<br>払い直しではなく、積み上げ。だから、最初の一歩は、気軽に踏み出せます。</p>
+    </div>
+    <p class="course-note">※別途ディプロマ料5,500円がかかります。　※整体基礎・上級コース修了で、認定講師の資格取得も目指せます。詳しくは説明会でご案内します。</p>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="feat pad">
+  <div class="wrap reveal">
+    <span class="latin-label">Why Us</span>
+    <div class="hline"></div>
+    <h2 class="sec-title">未経験でも、<span class="hl">一人じゃない</span></h2>
+    <p class="sec-intro">続けられる理由が、ここにあります。</p>
+    <div class="feat-grid">
+      <div class="feat-card"><div class="ic">i</div><h3>少人数制の丁寧な指導</h3><p>福岡校は、ともえ先生の自宅で開催。落ち着いた空間で、一人ひとりに丁寧に向き合います。</p></div>
+      <div class="feat-card"><div class="ic">ii</div><h3>仲間と学ぶグループ制</h3><p>多くの身体に触れて技術が磨かれ、相談できる仲間ができる。一人で悩まず、続けられます。</p></div>
+      <div class="feat-card"><div class="ic">iii</div><h3>本業と両立できる環境</h3><p>リモート授業＆録画視聴に対応。家事や仕事のすき間時間で、無理なく学べます。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq pad">
+  <div class="wrap reveal">
+    <span class="latin-label">Q & A</span>
+    <div class="hline"></div>
+    <h2 class="sec-title">よくある<span class="hl">ご質問</span></h2>
+    <div class="faq-list" style="margin-top:10px">
+      <div class="faq-item">
+        <button class="faq-q"><span><span class="qm">Q.</span>整体はまったくの未経験ですが、大丈夫ですか？</span><span class="tog">+</span></button>
+        <div class="faq-a"><div class="inner">はい、大丈夫です。受講生のほとんどが未経験からのスタートです。私自身も、工場勤務のパート主婦から始めました。完全初心者の方向けの頭蓋骨矯正コースから、丁寧にサポートします。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span><span class="qm">Q.</span>本業や子育てがあっても、続けられますか？</span><span class="tog">+</span></button>
+        <div class="faq-a"><div class="inner">続けられます。リモート授業と録画視聴に対応しているので、すき間時間で学べます。私も子育て中に、家事をしながら学んで技術を習得しました。あなたのペースを大切にするので、誰かと比較する必要はありません。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span><span class="qm">Q.</span>力に自信がなくても、施術できますか？</span><span class="tog">+</span></button>
+        <div class="faq-a"><div class="inner">はい。美彫骨整体は強い力で「バキバキ」する技術ではなく、頭蓋骨へのやさしいアプローチと優しい圧で整える技術です。だからこそ、力に自信のない女性でも、無理なく習得できます。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span><span class="qm">Q.</span>受講したら、本当に収入につながりますか？</span><span class="tog">+</span></button>
+        <div class="faq-a"><div class="inner">技術は手段ですが、本物だからこそ結果につながります。これまで育成した受講生のうち17名が開業・副業をスタートし、中には月70万円以上を達成した方もいます。サロン開業のためのマーケティングやマインドセットも、あわせて学べます。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span><span class="qm">Q.</span>まず、話を聞いてみたいのですが？</span><span class="tog">+</span></button>
+        <div class="faq-a"><div class="inner">ぜひ、無料説明会・体験会へお越しください。LINEからお気軽にお申し込みいただけます。あなたが「どうなりたいか」をお聞きしながら、ぴったりの進め方を一緒に考えます。勧誘は一切しませんので、安心してご参加ください。</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL -->
+<section class="final" id="final">
+  <div class="wrap">
+    <span class="latin-label">Take the first step</span>
+    <div class="hline"></div>
+    <h2>その一歩が、未来を<br><span class="hl">大きく変える</span>きっかけになる。</h2>
+    <p>「興味はあるけど、私には無理かも」——それは、過去の私と同じです。<br>大丈夫。まずは一歩、動いてみませんか。<br>あなたとお会いできる日を、楽しみにしています。</p>
+    <div><a href="https://lin.ee/rLZ7ro3" class="btn btn-fill" id="lineBtn" target="_blank" rel="noopener">LINEで無料説明会に申し込む<span class="ar">→</span></a></div>
+    <p class="line-note">LINE公式アカウントを友だち追加 →「説明会希望」と送るだけ</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fname">美彫骨整体スクール 九州</div>
+    <div class="flatin">Bichokotsu Seitai School</div>
+    <div>講師：深川友絵（美彫骨整体学院 認定講師）</div>
+    <div class="small">
+      一般社団法人 美彫骨整体学院<br>
+      〒759-6301 山口県下関市豊浦町川棚6700-3<br>
+      ※福岡校は、ともえ先生の自宅サロンにて開催しています
+    </div>
+  </div>
+</footer>
+
+<div class="sticky-cta" id="stickyCta">
+  <a href="#final" class="btn btn-fill">無料説明会で話を聞く →</a>
+</div>
+
+<script>
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.closest('.faq-item');
+      var a=item.querySelector('.faq-a');
+      var open=item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');i.querySelector('.faq-a').style.maxHeight=null;
+      });
+      if(!open){item.classList.add('open');a.style.maxHeight=a.scrollHeight+'px';}
+    });
+  });
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+  },{threshold:.1});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  var sticky=document.getElementById('stickyCta');
+  var hero=document.querySelector('.hero');
+  new IntersectionObserver(function(es){
+    es.forEach(function(e){e.isIntersecting?sticky.classList.remove('show'):sticky.classList.add('show');});
+  },{threshold:0}).observe(hero);
+</script>
+</body>
+</html>
